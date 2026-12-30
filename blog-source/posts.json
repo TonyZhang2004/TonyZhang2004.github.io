@@ -1,7 +1,6 @@
 [
   {
     "slug": "current-state-of-ai",
-    "source": "new-post.md",
     "title": "My Perception of the Current State of AI from a Technical Point of View",
     "preview": "A proof can pass a checker and a patch can pass its tests, but what does it take for someone else to build on that work?",
     "contents": true
@@ -18,7 +17,6 @@
   },
   {
     "slug": "frobenius-theorem",
-    "source": "first-post.md",
     "title": "A pure counting proof of Frobenius' Theorem",
     "preview": "A double-counting argument for Frobenius' theorem, following David Speyer's necklace construction without Möbius inversion.",
     "hero": "assets/figures/frobenius-necklace-black-hair.webp",
