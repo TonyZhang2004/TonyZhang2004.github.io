@@ -198,6 +198,14 @@ main section + section {
   max-width: 400px;
 }
 
+.figure--ferrari-sf-24 {
+  max-width: 468px;
+}
+
+.figure--ferrari-sf-24 a {
+  display: block;
+}
+
 .figure--branch-predict-sim {
   max-width: 532px;
 }

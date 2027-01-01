@@ -1,0 +1,1021 @@
+Ferrari SF-24 · 42207 · Unofficial interactive study
+Assembly reference: LEGO Technic 42207, booklet 6659809
+Assembled car adapted from Ghinghino’s LDraw model (transforms flattened, part references resolved).
+https://forums.ldraw.org/t/42207-monoposto-f1-ferrari-sf-24/8090
+
+LDraw.org parts library — https://library.ldraw.org/
+Creative Commons Attribution 4.0 — https://creativecommons.org/licenses/by/4.0/
+The part definitions have been converted to indexed, compressed triangle meshes with smoothed normals.
+Suspension, wheels, flex axles, V6, differential and pin placements adjusted for this model.
+The fitted shock unit compresses the spring and moves the piston along its axis.
+Unofficial parts: https://library.ldraw.org/library/unofficial/
+LEGO logo and instruction pages © The LEGO Group. https://assets.lego.com/logos/v8.5.0/brand-lego.svg
+Car graphics approximate selected printed and sticker details. LEGO, Technic and Ferrari
+are trademarks of their respective owners. This personal project is unaffiliated.
+File and creator credits (paths relative to https://library.ldraw.org/library/official/):
+ldconfig.ldr — LDraw.org
+p/1-16chrd.dat — Philippe Hurbain [Philo]
+p/1-16cyli.dat — Marc Klein [marckl]
+p/1-16cylo.dat — Max Martin Richter [MMR1988]
+p/1-16edge.dat — Marc Klein [marckl]
+p/1-16ring4.dat — Magnus Forsberg [MagFors]
+p/1-16tang.dat — Gerald Lasser [GeraldLasser]
+p/1-16tndis.dat — Massimo Maso [Sirio]
+p/1-4chrd.dat — Max Martin Richter [MMR1988]
+p/1-4con0.dat — Willy Tschager [Holly-Wood]
+p/1-4con10.dat — Willy Tschager [Holly-Wood]
+p/1-4con14.dat — Magnus Forsberg [MagFors]
+p/1-4con3.dat — Steve Bliss [sbliss]
+p/1-4con5.dat — Franklin W. Cain [fwcain]
+p/1-4con6.dat — Franklin W. Cain [fwcain]
+p/1-4con9.dat — [PTadmin]
+p/1-4cylc.dat — Mark Kennedy [mkennedy]
+p/1-4cyli.dat — James Jessiman
+p/1-4cylo.dat — Max Martin Richter [MMR1988]
+p/1-4cyls.dat — James Jessiman
+p/1-4cyls2.dat — Chris Dee [cwdee]
+p/1-4disc.dat — James Jessiman
+p/1-4edge.dat — James Jessiman
+p/1-4ering.dat — Steffen [Steffen]
+p/1-4ndis.dat — James Jessiman
+p/1-4ring1.dat — Chris Dee [cwdee]
+p/1-4ring10.dat — Willy Tschager [Holly-Wood]
+p/1-4ring12.dat — Franklin W. Cain [fwcain]
+p/1-4ring2.dat — Franklin W. Cain [fwcain]
+p/1-4ring3.dat — Willy Tschager [Holly-Wood]
+p/1-4ring4.dat — Willy Tschager [Holly-Wood]
+p/1-4ring5.dat — Franklin W. Cain [fwcain]
+p/1-4ring6.dat — Franklin W. Cain [fwcain]
+p/1-4ring7.dat — Franklin W. Cain [fwcain]
+p/1-4ring8.dat — Franklin W. Cain [fwcain]
+p/1-4tang.dat — Willy Tschager [Holly-Wood]
+p/1-8chrd.dat — Orion Pobursky [OrionP]
+p/1-8con3.dat — Willy Tschager [Holly-Wood]
+p/1-8cyli.dat — James Jessiman
+p/1-8cylo.dat — Tim Gould [timgould]
+p/1-8cyls.dat — Willy Tschager [Holly-Wood]
+p/1-8cyls2.dat — Paul Easter [pneaster]
+p/1-8edge.dat — James Jessiman
+p/1-8ering.dat — Gerald Lasser [GeraldLasser]
+p/1-8ndis.dat — James Jessiman
+p/1-8ring19.dat — Willy Tschager [Holly-Wood]
+p/1-8ring2.dat — Willy Tschager [Holly-Wood]
+p/1-8ring3.dat — Paul Easter [pneaster]
+p/1-8ring5.dat — Chris Dee [cwdee]
+p/1-8ring6.dat — Paul Easter [pneaster]
+p/1-8ring8.dat — Paul Easter [pneaster]
+p/1-8ring9.dat — Steffen [Steffen]
+p/1-8sphe.dat — James Jessiman
+p/1-8tang.dat — Steffen [Steffen]
+p/1-8tndis.dat — Massimo Maso [Sirio]
+p/11-16cyli.dat — Willy Tschager [Holly-Wood]
+p/11-16edge.dat — Willy Tschager [Holly-Wood]
+p/13-16cyli.dat — Willy Tschager [Holly-Wood]
+p/13-16edge.dat — Willy Tschager [Holly-Wood]
+p/2-4chrd.dat — Philippe Hurbain [Philo]
+p/2-4cylc.dat — Alex Taylor [anathema]
+p/2-4cyli.dat — James Jessiman
+p/2-4cylo.dat — Max Martin Richter [MMR1988]
+p/2-4disc.dat — James Jessiman
+p/2-4edge.dat — James Jessiman
+p/2-4ering.dat — Damien Roux [Darats]
+p/2-4ndis.dat — James Jessiman
+p/2-4ring12.dat — Willy Tschager [Holly-Wood]
+p/2-4ring14.dat — Willy Tschager [Holly-Wood]
+p/2-4ring16.dat — Donald Sutter [technog]
+p/2-4ring2.dat — Chris Dee [cwdee]
+p/2-4ring3.dat — James Jessiman
+p/2-4ring4.dat — Paul Easter [pneaster]
+p/2-4ring6.dat — Niels Karsdorp [nielsk]
+p/2-4ring8.dat — Willy Tschager [Holly-Wood]
+p/2-4ring9.dat — Willy Tschager [Holly-Wood]
+p/2-8sphe.dat — James Jessiman
+p/3-16chrd.dat — Niels Karsdorp [nielsk]
+p/3-16con1.dat — Willy Tschager [Holly-Wood]
+p/3-16con14.dat — Philippe Hurbain [Philo]
+p/3-16con19.dat — Rene Rechthaler [Blechtaler]
+p/3-16con2.dat — Philippe Hurbain [Philo]
+p/3-16con3.dat — Philippe Hurbain [Philo]
+p/3-16con5.dat — Philippe Hurbain [Philo]
+p/3-16cyli.dat — Mark Kennedy [mkennedy]
+p/3-16cylo.dat — J.C. Tchang [tchang]
+p/3-16cyls.dat — Niels Karsdorp [nielsk]
+p/3-16cys2.dat — Donald Sutter [technog]
+p/3-16edge.dat — Donald Sutter [technog]
+p/3-16ndis.dat — Magnus Forsberg [MagFors]
+p/3-16ring12.dat — Alex Taylor [anathema]
+p/3-16ring13.dat — Philippe Hurbain [Philo]
+p/3-16ring2.dat — Philippe Hurbain [Philo]
+p/3-16ring3.dat — Philippe Hurbain [Philo]
+p/3-16ring4.dat — Philippe Hurbain [Philo]
+p/3-16ring6.dat — Alex Taylor [anathema]
+p/3-16ring7.dat — Willy Tschager [Holly-Wood]
+p/3-16ring8.dat — Philippe Hurbain [Philo]
+p/3-16tang.dat — Massimo Maso [Sirio]
+p/3-16tndis.dat — Massimo Maso [Sirio]
+p/3-4cyli.dat — James Jessiman
+p/3-4edge.dat — James Jessiman
+p/3-4ndis.dat — James Jessiman
+p/3-4ring2.dat — Mark Kennedy [mkennedy]
+p/3-8con4.dat — J.C. Tchang [tchang]
+p/3-8con6.dat — Philippe Hurbain [Philo]
+p/3-8con9.dat — Philippe Hurbain [Philo]
+p/3-8cyli.dat — James Jessiman
+p/3-8cylo.dat — J.C. Tchang [tchang]
+p/3-8disc.dat — Willy Tschager [Holly-Wood]
+p/3-8edge.dat — James Jessiman
+p/3-8ring12.dat — Niels Karsdorp [nielsk]
+p/3-8ring2.dat — Willy Tschager [Holly-Wood]
+p/3-8ring5.dat — Niels Karsdorp [nielsk]
+p/3-8ring7.dat — Willy Tschager [Holly-Wood]
+p/3-8ring8.dat — Willy Tschager [Holly-Wood]
+p/3-8ring9.dat — Willy Tschager [Holly-Wood]
+p/4-4con0.dat — Willy Tschager [Holly-Wood]
+p/4-4con1.dat — Steve Bliss [sbliss]
+p/4-4con14.dat — Niels Karsdorp [nielsk]
+p/4-4con3.dat — Niels Karsdorp [nielsk]
+p/4-4con5.dat — Niels Karsdorp [nielsk]
+p/4-4con6.dat — Niels Karsdorp [nielsk]
+p/4-4con7.dat — Niels Karsdorp [nielsk]
+p/4-4con8.dat — Steve Bliss [sbliss]
+p/4-4con9.dat — Willy Tschager [Holly-Wood]
+p/4-4cyl1sph2.dat — Magnus Forsberg [MagFors]
+p/4-4cylc.dat — Alex Taylor [anathema]
+p/4-4cyli.dat — James Jessiman
+p/4-4cylo.dat — Mark Kennedy [mkennedy]
+p/4-4cyls.dat — Donald Sutter [technog]
+p/4-4cylse.dat — Willy Tschager [Holly-Wood]
+p/4-4disc.dat — James Jessiman
+p/4-4edge.dat — James Jessiman
+p/4-4ering.dat — Philippe Hurbain [Philo]
+p/4-4ndis.dat — James Jessiman
+p/4-4ring1.dat — James Jessiman
+p/4-4ring12.dat — Willy Tschager [Holly-Wood]
+p/4-4ring13.dat — Willy Tschager [Holly-Wood]
+p/4-4ring14.dat — Willy Tschager [Holly-Wood]
+p/4-4ring2.dat — James Jessiman
+p/4-4ring25.dat — Willy Tschager [Holly-Wood]
+p/4-4ring3.dat — James Jessiman
+p/4-4ring4.dat — James Jessiman
+p/4-4ring5.dat — Mark Kennedy [mkennedy]
+p/4-4ring6.dat — Mark Kennedy [mkennedy]
+p/4-4ring7.dat — James Jessiman
+p/4-4ring8.dat — Steffen [Steffen]
+p/4-4ring9.dat — Magnus Forsberg [MagFors]
+p/4-8sphe.dat — James Jessiman
+p/48/1-12chrd.dat — Willy Tschager [Holly-Wood]
+p/48/1-12cyli.dat — Willy Tschager [Holly-Wood]
+p/48/1-12cylo.dat — Max Martin Richter [MMR1988]
+p/48/1-12edge.dat — Willy Tschager [Holly-Wood]
+p/48/1-12tndis.dat — Magnus Forsberg [MagFors]
+p/48/1-16chrd.dat — Michael Heidemann [mikeheide]
+p/48/1-16cyli.dat — Willy Tschager [Holly-Wood]
+p/48/1-16cylo.dat — Max Martin Richter [MMR1988]
+p/48/1-16edge.dat — Willy Tschager [Holly-Wood]
+p/48/1-16tndis.dat — Massimo Maso [Sirio]
+p/48/1-24chrd.dat — Alex Taylor [anathema]
+p/48/1-3edge.dat — Mark Kennedy [mkennedy]
+p/48/1-48cyli.dat — Willy Tschager [Holly-Wood]
+p/48/1-48edge.dat — Alex Taylor [anathema]
+p/48/1-4chrd.dat — Willy Tschager [Holly-Wood]
+p/48/1-4con14.dat — Willy Tschager [Holly-Wood]
+p/48/1-4con15.dat — Steve Bliss [sbliss]
+p/48/1-4con19.dat — Philippe Hurbain [Philo]
+p/48/1-4con23.dat — Willy Tschager [Holly-Wood]
+p/48/1-4cyli.dat — Magnus Forsberg [MagFors]
+p/48/1-4cylo.dat — Max Martin Richter [MMR1988]
+p/48/1-4edge.dat — Magnus Forsberg [MagFors]
+p/48/1-4ring31.dat — Willy Tschager [Holly-Wood]
+p/48/1-4ring5.dat — Willy Tschager [Holly-Wood]
+p/48/1-4ring9.dat — Paul Easter [pneaster]
+p/48/1-4tang.dat — Willy Tschager [Holly-Wood]
+p/48/1-6cyli.dat — Mark Kennedy [mkennedy]
+p/48/1-6edge.dat — Mark Kennedy [mkennedy]
+p/48/1-8chrd.dat — Willy Tschager [Holly-Wood]
+p/48/1-8con10.dat — Philippe Hurbain [Philo]
+p/48/1-8con16.dat — Philippe Hurbain [Philo]
+p/48/1-8con28.dat — Jens Brühl [jb70]
+p/48/1-8con3.dat — Philippe Hurbain [Philo]
+p/48/1-8con5.dat — Philippe Hurbain [Philo]
+p/48/1-8con6.dat — Philippe Hurbain [Philo]
+p/48/1-8cyli.dat — Steve Bliss [sbliss]
+p/48/1-8cylo.dat — Max Martin Richter [MMR1988]
+p/48/1-8edge.dat — [PTadmin]
+p/48/1-8ring10.dat — Paul Easter [pneaster]
+p/48/1-8ring11.dat — Philippe Hurbain [Philo]
+p/48/1-8ring2.dat — Magnus Forsberg [MagFors]
+p/48/1-8ring6.dat — Willy Tschager [Holly-Wood]
+p/48/1-8ring9.dat — Paul Easter [pneaster]
+p/48/1-8tang.dat — Willy Tschager [Holly-Wood]
+p/48/2-4cyli.dat — Willy Tschager [Holly-Wood]
+p/48/2-4edge.dat — Paul Easter [pneaster]
+p/48/3-16aring.dat — Magnus Forsberg [MagFors]
+p/48/3-16cyli.dat — Mark Kennedy [mkennedy]
+p/48/3-16edge.dat — Willy Tschager [Holly-Wood]
+p/48/4-4aring.dat — Philippe Hurbain [Philo]
+p/48/4-4con12.dat — Willy Tschager [Holly-Wood]
+p/48/4-4con20.dat — Willy Tschager [Holly-Wood]
+p/48/4-4con24.dat — Mark Kennedy [mkennedy]
+p/48/4-4con30.dat — Willy Tschager [Holly-Wood]
+p/48/4-4con5.dat — Willy Tschager [Holly-Wood]
+p/48/4-4con6.dat — Massimo Maso [Sirio]
+p/48/4-4con64.dat — Philippe Hurbain [Philo]
+p/48/4-4con7.dat — Willy Tschager [Holly-Wood]
+p/48/4-4con8.dat — Willy Tschager [Holly-Wood]
+p/48/4-4cyli.dat — Paul Easter [pneaster]
+p/48/4-4cylo.dat — Philippe Hurbain [Philo]
+p/48/4-4edge.dat — Paul Easter [pneaster]
+p/48/4-4rin13.dat — Mark Kennedy [mkennedy]
+p/48/4-4ring10.dat — Willy Tschager [Holly-Wood]
+p/48/4-4ring12.dat — Mark Kennedy [mkennedy]
+p/48/4-4ring13.dat — Mark Kennedy [mkennedy]
+p/48/4-4ring14.dat — Willy Tschager [Holly-Wood]
+p/48/4-4ring22.dat — Philippe Hurbain [Philo]
+p/48/4-4ring24.dat — Willy Tschager [Holly-Wood]
+p/48/4-4ring3.dat — Mark Kennedy [mkennedy]
+p/48/4-4ring4.dat — Mark Kennedy [mkennedy]
+p/48/4-4ring6.dat — Willy Tschager [Holly-Wood]
+p/48/4-4ring7.dat — Mark Kennedy [mkennedy]
+p/48/4-4ring8.dat — Willy Tschager [Holly-Wood]
+p/48/4-4ring9.dat — Paul Easter [pneaster]
+p/48/5-24cyli.dat — Willy Tschager [Holly-Wood]
+p/48/5-24cylo.dat — Max Martin Richter [MMR1988]
+p/48/5-24edge.dat — Paul Easter [pneaster]
+p/48/5-24ring5.dat — Chris Dee [cwdee]
+p/48/5-24ring6.dat — Chris Dee [cwdee]
+p/48/5-48edge.dat — Alex Taylor [anathema]
+p/48/tm04o2500.dat — Philippe Hurbain [Philo]
+p/5-16cyli.dat — Philippe Hurbain [Philo]
+p/5-16cylo.dat — Max Martin Richter [MMR1988]
+p/5-16edge.dat — Philippe Hurbain [Philo]
+p/5-8cyli.dat — Mark Kennedy [mkennedy]
+p/5-8cylo.dat — J.C. Tchang [tchang]
+p/5-8edge.dat — Mark Kennedy [mkennedy]
+p/5-8ring2.dat — Alex Taylor [anathema]
+p/5-8ring3.dat — Willy Tschager [Holly-Wood]
+p/7-16cyli.dat — Magnus Forsberg [MagFors]
+p/7-16cylo.dat — Max Martin Richter [MMR1988]
+p/7-16edge.dat — Orion Pobursky [OrionP]
+p/7-16ring6.dat — Owen Burgoyne [C3POwen]
+p/7-8cyli.dat — Willy Tschager [Holly-Wood]
+p/7-8ring8.dat — Willy Tschager [Holly-Wood]
+p/8-8sphe.dat — James Jessiman
+p/8/1-4cyli.dat — Philippe Hurbain [Philo]
+p/8/1-4cylo.dat — Magnus Forsberg [MagFors]
+p/8/1-4cyls.dat — Philippe Hurbain [Philo]
+p/8/1-4edge.dat — Philippe Hurbain [Philo]
+p/8/1-4ndis.dat — Magnus Forsberg [MagFors]
+p/8/2-4chrd.dat — Magnus Forsberg [MagFors]
+p/8/2-4cyli.dat — Philippe Hurbain [Philo]
+p/8/2-4cylo.dat — Magnus Forsberg [MagFors]
+p/8/2-4edge.dat — Philippe Hurbain [Philo]
+p/8/2-4ndis.dat — Magnus Forsberg [MagFors]
+p/8/3-8chrd.dat — Philippe Hurbain [Philo]
+p/8/3-8cyli.dat — Philippe Hurbain [Philo]
+p/8/3-8cylo.dat — Philippe Hurbain [Philo]
+p/8/3-8edge.dat — Philippe Hurbain [Philo]
+p/9-16edge.dat — Orion Pobursky [OrionP]
+p/axl2ho10.dat — Michael Heidemann [mikeheide]
+p/axl2hol2.dat — Willy Tschager [Holly-Wood]
+p/axl2hol3.dat — Willy Tschager [Holly-Wood]
+p/axl2hol8.dat — Michael Heidemann [mikeheide]
+p/axl2hol9.dat — Michael Heidemann [mikeheide]
+p/axl2hole.dat — Steve Bliss [sbliss]
+p/axl3ho10.dat — Santeri Piippo [arezey]
+p/axl3hol2.dat — Santeri Piippo [arezey]
+p/axl3hol3.dat — Santeri Piippo [arezey]
+p/axl3hol8.dat — Santeri Piippo [arezey]
+p/axl3hol9.dat — Santeri Piippo [arezey]
+p/axl3hole.dat — J.C. Tchang [tchang]
+p/axl4hol2.dat — Santeri Piippo [arezey]
+p/axl4hol3.dat — Santeri Piippo [arezey]
+p/axl4hole.dat — Santeri Piippo [arezey]
+p/axl5end.dat — Magnus Forsberg [MagFors]
+p/axl5ho10.dat — Magnus Forsberg [MagFors]
+p/axl5hol8.dat — Magnus Forsberg [MagFors]
+p/axl5hol9.dat — Magnus Forsberg [MagFors]
+p/axleconnect.dat — Santeri Piippo [arezey]
+p/axleend.dat — Steve Bliss [sbliss]
+p/axleend2.dat — Magnus Forsberg [MagFors]
+p/axleend20.dat — Magnus Forsberg [MagFors]
+p/axleho10.dat — Steve Bliss [sbliss]
+p/axleho12.dat — Rene Rechthaler [Blechtaler]
+p/axlehol0.dat — Santeri Piippo [arezey]
+p/axlehol2.dat — James Jessiman
+p/axlehol3.dat — James Jessiman
+p/axlehol4.dat — James Jessiman
+p/axlehol5.dat — James Jessiman
+p/axlehol6.dat — Steve Bliss [sbliss]
+p/axlehol8.dat — Steve Bliss [sbliss]
+p/axlehol9.dat — Steve Bliss [sbliss]
+p/axlehole.dat — James Jessiman
+p/beamhol2.dat — Willy Tschager [Holly-Wood]
+p/beamhole.dat — Willy Tschager [Holly-Wood]
+p/box2-11.dat — Steffen [Steffen]
+p/box2-5.dat — Steffen [Steffen]
+p/box2-7.dat — Willy Tschager [Holly-Wood]
+p/box2-9p.dat — Willy Tschager [Holly-Wood]
+p/box3u2p.dat — Niels Karsdorp [nielsk]
+p/box3u4a.dat — Niels Karsdorp [nielsk]
+p/box3u4p.dat — Willy Tschager [Holly-Wood]
+p/box3u5p.dat — Willy Tschager [Holly-Wood]
+p/box3u8p.dat — James Jessiman
+p/box4-1.dat — Tore Eriksson [Tore_Eriksson]
+p/box4-2p.dat — Willy Tschager [Holly-Wood]
+p/box4-4a.dat — Willy Tschager [Holly-Wood]
+p/box4.dat — James Jessiman
+p/box4o8a.dat — Steffen [Steffen]
+p/box4t.dat — Tore Eriksson [Tore_Eriksson]
+p/box5-1.dat — J.C. Tchang [tchang]
+p/box5-4a.dat — Willy Tschager [Holly-Wood]
+p/box5.dat — James Jessiman
+p/bump5000.dat — Magnus Forsberg [MagFors]
+p/bush.dat — Willy Tschager [Holly-Wood]
+p/bush0.dat — Willy Tschager [Holly-Wood]
+p/bush0a.dat — Gerald Lasser [GeraldLasser]
+p/bush1.dat — Mark Kennedy [mkennedy]
+p/confric10.dat — Philippe Hurbain [Philo]
+p/confric3.dat — Philippe Hurbain [Philo]
+p/confric4.dat — Owen Burgoyne [C3POwen]
+p/confric5.dat — Donald Sutter [technog]
+p/confric6.dat — Donald Sutter [technog]
+p/confric8.dat — Donald Sutter [technog]
+p/confric9.dat — Donald Sutter [technog]
+p/confricrib1.dat — Philippe Hurbain [Philo]
+p/confricrib2.dat — Philippe Hurbain [Philo]
+p/confricrib3.dat — Philippe Hurbain [Philo]
+p/confricrib4.dat — Philippe Hurbain [Philo]
+p/connect.dat — James Jessiman
+p/connect2.dat — James Jessiman
+p/connect4.dat — James Jessiman
+p/connect8.dat — Owen Burgoyne [C3POwen]
+p/connectcollar1.dat — Philippe Hurbain [Philo]
+p/connectcollar4.dat — Philippe Hurbain [Philo]
+p/connectring.dat — Jens Brühl [jb70]
+p/connectslit2.dat — Philippe Hurbain [Philo]
+p/connectslit3.dat — Jens Brühl [jb70]
+p/connectslit4.dat — Jens Brühl [jb70]
+p/connhol2.dat — Santeri Piippo [arezey]
+p/connhol3.dat — Magnus Forsberg [MagFors]
+p/connhole.dat — Magnus Forsberg [MagFors]
+p/empty.dat — Steffen [Steffen]
+p/fric.dat — Owen Burgoyne [C3POwen]
+p/npeghol10.dat — Philippe Hurbain [Philo]
+p/npeghol18.dat — Massimo Maso [Sirio]
+p/npeghol19.dat — Max Murtazin [SwampKryakwa]
+p/npeghol2.dat — Orion Pobursky [OrionP]
+p/npeghol20.dat — Max Murtazin [SwampKryakwa]
+p/npeghol21.dat — Ralf Kochanowski [rkoch]
+p/npeghol3.dat — Max Murtazin [SwampKryakwa]
+p/npeghol3a.dat — Max Murtazin [SwampKryakwa]
+p/npeghol4.dat — Max Murtazin [SwampKryakwa]
+p/npeghol4a.dat — Max Murtazin [SwampKryakwa]
+p/npeghol6a.dat — Max Murtazin [SwampKryakwa]
+p/npeghol6c.dat — Magnus Forsberg [MagFors]
+p/npeghol6d.dat — Max Murtazin [SwampKryakwa]
+p/npeghol7.dat — Max Murtazin [SwampKryakwa]
+p/npeghol7a.dat — Max Murtazin [SwampKryakwa]
+p/npeghol8.dat — Philippe Hurbain [Philo]
+p/npeghol9.dat — Philippe Hurbain [Philo]
+p/npeghole.dat — Max Murtazin [SwampKryakwa]
+p/peghole.dat — James Jessiman
+p/peghole4.dat — Willy Tschager [Holly-Wood]
+p/peghole5.dat — Willy Tschager [Holly-Wood]
+p/r04o1000.dat — Philippe Hurbain [Philo]
+p/rect.dat — James Jessiman
+p/rect1.dat — Chris Dee [cwdee]
+p/rect2a.dat — Chris Dee [cwdee]
+p/rect2p.dat — Donald Sutter [technog]
+p/rect3.dat — Mark Kennedy [mkennedy]
+p/stud.dat — James Jessiman
+p/stud2.dat — James Jessiman
+p/stud2a.dat — James Jessiman
+p/stud3.dat — James Jessiman
+p/stud3a.dat — James Jessiman
+p/stud4.dat — James Jessiman
+p/stud4a.dat — James Jessiman
+p/stud4o.dat — Magnus Forsberg [MagFors]
+p/stug-1x2.dat — Steffen [Steffen]
+p/stug-1x3.dat — Steffen [Steffen]
+p/stug4-1x2.dat — Steffen [Steffen]
+p/t01i2000.dat — Max Martin Richter [MMR1988]
+p/t01o1154.dat — Michael Heidemann [mikeheide]
+p/t04i2500.dat — Paul Easter [pneaster]
+p/tootb28.dat — Philippe Hurbain [Philo]
+p/tootb28s.dat — Philippe Hurbain [Philo]
+p/tooth16.dat — Willy Tschager [Holly-Wood]
+p/tooth8a.dat — Willy Tschager [Holly-Wood]
+p/toothb12.dat — Mark Kennedy [mkennedy]
+p/toothr.dat — Mark Kennedy [mkennedy]
+p/tri3u1.dat — Mark Kennedy [mkennedy]
+parts/10197.dat — Rolf Osterthun [Rolf]
+parts/10928.dat — Daniele Benedettelli [benedettelli]
+parts/11214.dat — Philippe Hurbain [Philo]
+parts/11478.dat — Max Martin Richter [MMR1988]
+parts/11946.dat — Philippe Hurbain [Philo]
+parts/11947.dat — Philippe Hurbain [Philo]
+parts/11950.dat — Philippe Hurbain [Philo]
+parts/14720.dat — Philippe Hurbain [Philo]
+parts/15038.dat — Philippe Hurbain [Philo]
+parts/15100.dat — Philippe Hurbain [Philo]
+parts/15458.dat — Philippe Hurbain [Philo]
+parts/15462.dat — Max Martin Richter [MMR1988]
+parts/18651.dat — Owen Burgoyne [C3POwen]
+parts/18654.dat — Owen Burgoyne [C3POwen]
+parts/18944.dat — Philippe Hurbain [Philo]
+parts/18946.dat — Philippe Hurbain [Philo]
+parts/18947.dat — Philippe Hurbain [Philo]
+parts/18948.dat — Philippe Hurbain [Philo]
+parts/22961.dat — Philippe Hurbain [Philo]
+parts/2387.dat — Philippe Hurbain [Philo]
+parts/2389.dat — Philippe Hurbain [Philo]
+parts/2391.dat — Philippe Hurbain [Philo]
+parts/23948.dat — Rolf Osterthun [Rolf]
+parts/24119.dat — Philippe Hurbain [Philo]
+parts/2412b.dat — Guy Vivan [guyvivan]
+parts/24316.dat — Owen Burgoyne [C3POwen]
+parts/2477.dat — Gerald Lasser [GeraldLasser]
+parts/26287.dat — Philippe Hurbain [Philo]
+parts/26603.dat — Philippe Hurbain [Philo]
+parts/2736.dat — James Jessiman
+parts/2780.dat — Guy Vivan [guyvivan]
+parts/27940.dat — Philippe Hurbain [Philo]
+parts/2851.dat — Guy Vivan [guyvivan]
+parts/2852.dat — Guy Vivan [guyvivan]
+parts/2853b.dat — Magnus Forsberg [MagFors]
+parts/2854.dat — Guy Vivan [guyvivan]
+parts/3023b.dat — James Jessiman
+parts/3070b.dat — Chris Dee [cwdee]
+parts/3167.dat — Philippe Hurbain [Philo]
+parts/32013.dat — Lutz Uhlmann [El-Lutzo]
+parts/32015.dat — Lutz Uhlmann [El-Lutzo]
+parts/32017.dat — Lutz Uhlmann [El-Lutzo]
+parts/32034.dat — Lutz Uhlmann [El-Lutzo]
+parts/32039.dat — Guy Vivan [guyvivan]
+parts/32054.dat — Guy Vivan [guyvivan]
+parts/32056.dat — Lutz Uhlmann [El-Lutzo]
+parts/32062.dat — Steve Bliss [sbliss]
+parts/32063.dat — Lutz Uhlmann [El-Lutzo]
+parts/32073.dat — Magnus Forsberg [MagFors]
+parts/32123a.dat — Steve Bliss [sbliss]
+parts/32140.dat — Guy Vivan [guyvivan]
+parts/32184.dat — Jeff Boen [onyx]
+parts/32202flex.dat — Ghinghino (curve) and Steve Bliss (axle tips)
+parts/32209.dat — Steve Bliss [sbliss]
+parts/32235flex.dat — Ghinghino (curve) and Steve Bliss (axle tips)
+parts/32269.dat — Marc Klein [marckl]
+parts/32270.dat — Marc Klein [marckl]
+parts/32278.dat — Ishino Keiichiro
+parts/32291.dat — Guy Vivan [guyvivan]
+parts/32316.dat — Philippe Hurbain [Philo]
+parts/32348.dat — Ishino Keiichiro
+parts/32449.dat — Guy Vivan [guyvivan]
+parts/32494.dat — Donald Sutter [technog]
+parts/32523.dat — Tim Gould [timgould]
+parts/32524.dat — Philippe Hurbain [Philo]
+parts/32525.dat — Philippe Hurbain [Philo]
+parts/32526.dat — Jonathan P. Brown
+parts/32556b.dat — Magnus Forsberg [MagFors]
+parts/33299b.dat — Santeri Piippo [arezey]
+parts/3623.dat — James Jessiman
+parts/3673.dat — James Jessiman
+parts/3705.dat — James Jessiman
+parts/3706.dat — James Jessiman
+parts/3707.dat — James Jessiman
+parts/3713.dat — James Jessiman
+parts/3749.dat — James Jessiman
+parts/39793.dat — Philippe Hurbain [Philo]
+parts/39794.dat — Philippe Hurbain [Philo]
+parts/40001.dat — Santeri Piippo [arezey]
+parts/40490.dat — Ross Crawford [rosco]
+parts/41239.dat — Guy Vivan [guyvivan]
+parts/41677.dat — Orion Pobursky [OrionP]
+parts/42003.dat — Donald Sutter [technog]
+parts/4254.dat — Jeff Boen [onyx]
+parts/4255.dat — Jeff Boen [onyx]
+parts/42610.dat — Michael Heidemann [mikeheide]
+parts/4274.dat — James Jessiman
+parts/43093.dat — Donald Sutter [technog]
+parts/43857.dat — Donald Sutter [technog]
+parts/4410.dat — Philippe Hurbain [Philo]
+parts/44294.dat — Magnus Forsberg [MagFors]
+parts/4472.dat — Philippe Hurbain [Philo]
+parts/4500.dat — Philippe Hurbain [Philo]
+parts/4519.dat — James Jessiman
+parts/4526.dat — Jeff Jones [notmaster]
+parts/4527.dat — Philippe Hurbain [Philo]
+parts/5426.dat — Philippe Hurbain [Philo]
+parts/5427.dat — Javier Orquera [kuramapika1]
+parts/5780.dat — Philippe Hurbain [Philo]
+parts/59443.dat — Philippe Hurbain [Philo]
+parts/5995.dat — Gerald Lasser [GeraldLasser]
+parts/5996.dat — Gerald Lasser [GeraldLasser]
+parts/5997.dat — Gerald Lasser [GeraldLasser]
+parts/60483.dat — Philippe Hurbain [Philo]
+parts/60484.dat — Philippe Hurbain [Philo]
+parts/60485.dat — Philippe Hurbain [Philo]
+parts/61408.dat — Massimo Maso [Sirio]
+parts/61678.dat — Tim Gould [timgould]
+parts/62821.dat — Philippe Hurbain [Philo]
+parts/63869.dat — Santeri Piippo [arezey]
+parts/64000.dat — Philippe Hurbain [Philo]
+parts/64178.dat — Santeri Piippo [arezey]
+parts/64179.dat — Santeri Piippo [arezey]
+parts/64391.dat — Philippe Hurbain [Philo]
+parts/64393.dat — Philippe Hurbain [Philo]
+parts/64681.dat — Philippe Hurbain [Philo]
+parts/64683.dat — Philippe Hurbain [Philo]
+parts/64782.dat — Philippe Hurbain [Philo]
+parts/65249.dat — Philippe Hurbain [Philo]
+parts/6536.dat — James Jessiman
+parts/65422.dat — Gerald Lasser [GeraldLasser]
+parts/6558.dat — James Jessiman
+parts/65766.dat — Jens Brühl [jb70]
+parts/6587.dat — James Jessiman
+parts/6589.dat — Jeroen Ottens [JeroenOttens]
+parts/6608.dat — Philippe Hurbain [Philo]
+parts/6614.dat — Gerald Lasser [GeraldLasser]
+parts/6628.dat — William Howard [WilliamH]
+parts/6629.dat — James Jessiman
+parts/6632.dat — Guy Vivan [guyvivan]
+parts/6641.dat — Marc Klein [marckl]
+parts/67142.dat — Gerald Lasser [GeraldLasser]
+parts/67491.dat — Gerald Lasser [GeraldLasser]
+parts/68196.dat — Gerald Lasser [GeraldLasser]
+parts/69778.dat — Philippe Hurbain [Philo]
+parts/69779.dat — Philippe Hurbain [Philo]
+parts/69819.dat — Philippe Hurbain [Philo]
+parts/7101.dat — Gerald Lasser [GeraldLasser]
+parts/71682.dat — Gerald Lasser [GeraldLasser]
+parts/71708.dat — Gerald Lasser [GeraldLasser]
+parts/71709.dat — Gerald Lasser [GeraldLasser]
+parts/71710.dat — Gerald Lasser [GeraldLasser]
+parts/73507.dat — Gerald Lasser [GeraldLasser]
+parts/77765.dat — Philippe Hurbain [Philo]
+parts/80267.dat — Philippe Hurbain [Philo]
+parts/80268.dat — Philippe Hurbain [Philo]
+parts/80271.dat — Philippe Hurbain [Philo]
+parts/80272.dat — Philippe Hurbain [Philo]
+parts/80274.dat — Jens Brühl [jb70]
+parts/80278.dat — Jens Brühl [jb70]
+parts/80286.dat — Philippe Hurbain [Philo]
+parts/81346.dat — Philippe Hurbain [Philo]
+parts/85940.dat — Magnus Forsberg [MagFors]
+parts/87082.dat — Philippe Hurbain [Philo]
+parts/87083.dat — Philippe Hurbain [Philo]
+parts/87408.dat — Philippe Hurbain [Philo]
+parts/87761.dat — Philippe Hurbain [Philo]
+parts/89678.dat — Vincent Messenet [Cheenzo]
+parts/89679.dat — Gerald Lasser [GeraldLasser]
+parts/89954p01.dat — Philippe Hurbain [Philo]
+parts/90033.dat — Philippe Hurbain [Philo]
+parts/92906.dat — Philippe Hurbain [Philo]
+parts/92907.dat — Philippe Hurbain [Philo]
+parts/92909.dat — Philippe Hurbain [Philo]
+parts/94925.dat — J.C. Tchang [tchang]
+parts/98138.dat — Magnus Forsberg [MagFors]
+parts/99008.dat — Philippe Hurbain [Philo]
+parts/99773.dat — Philippe Hurbain [Philo]
+parts/s/15038s01.dat — Philippe Hurbain [Philo]
+parts/s/15038s02.dat — Philippe Hurbain [Philo]
+parts/s/15100s01.dat — Philippe Hurbain [Philo]
+parts/s/23801s02.dat — Jens Brühl [jb70]
+parts/s/23801s03.dat — Jens Brühl [jb70]
+parts/s/2387s01.dat — Jens Brühl [jb70]
+parts/s/24119s01.dat — Philippe Hurbain [Philo]
+parts/s/26287s01.dat — Philippe Hurbain [Philo]
+parts/s/26287s02.dat — Philippe Hurbain [Philo]
+parts/s/26603s01.dat — Philippe Hurbain [Philo]
+parts/s/2739as01.dat — Donald Sutter [technog]
+parts/s/2853s01.dat — Magnus Forsberg [MagFors]
+parts/s/3023bs01.dat — Massimo Maso [Sirio]
+parts/s/3070bs01.dat — Chris Dee [cwdee]
+parts/s/3167s01.dat — Philippe Hurbain [Philo]
+parts/s/32013s01.dat — Philippe Hurbain [Philo]
+parts/s/32039s01.dat — Philippe Hurbain [Philo]
+parts/s/32269s01.dat — Philippe Hurbain [Philo]
+parts/s/32269s02.dat — Philippe Hurbain [Philo]
+parts/s/32316s01.dat — Jens Brühl [jb70]
+parts/s/32523s01.dat — Philippe Hurbain [Philo]
+parts/s/32526s01.dat — Philippe Hurbain [Philo]
+parts/s/32556s01.dat — Magnus Forsberg [MagFors]
+parts/s/33299s01.dat — Santeri Piippo [arezey]
+parts/s/3623s01.dat — Massimo Maso [Sirio]
+parts/s/39790s01.dat — Philippe Hurbain [Philo]
+parts/s/39790s02.dat — Philippe Hurbain [Philo]
+parts/s/39793s01.dat — Philippe Hurbain [Philo]
+parts/s/40001s01.dat — Santeri Piippo [arezey]
+parts/s/40001s02.dat — Santeri Piippo [arezey]
+parts/s/4472s01.dat — Philippe Hurbain [Philo]
+parts/s/4472s02.dat — Philippe Hurbain [Philo]
+parts/s/4472s03.dat — Philippe Hurbain [Philo]
+parts/s/4500s01.dat — Philippe Hurbain [Philo]
+parts/s/5427s01.dat — Javier Orquera [kuramapika1]
+parts/s/5427s02.dat — Javier Orquera [kuramapika1]
+parts/s/57515s01.dat — Philippe Hurbain [Philo]
+parts/s/57515s02.dat — Jens Brühl [jb70]
+parts/s/5780s01.dat — Philippe Hurbain [Philo]
+parts/s/5996s01.dat — Gerald Lasser [GeraldLasser]
+parts/s/60483s01.dat — Jens Brühl [jb70]
+parts/s/60483s02.dat — Gerald Lasser [GeraldLasser]
+parts/s/61678s01.dat — Philippe Hurbain [Philo]
+parts/s/6246s01.dat — Philippe Hurbain [Philo]
+parts/s/64178s01.dat — Santeri Piippo [arezey]
+parts/s/64179s01.dat — Santeri Piippo [arezey]
+parts/s/64683s01.dat — Philippe Hurbain [Philo]
+parts/s/64683s02.dat — Jens Brühl [jb70]
+parts/s/64781s02.dat — Philippe Hurbain [Philo]
+parts/s/64782s01.dat — Gerald Lasser [GeraldLasser]
+parts/s/65422s01.dat — Gerald Lasser [GeraldLasser]
+parts/s/65422s02.dat — Philippe Hurbain [Philo]
+parts/s/65766s01.dat — Jens Brühl [jb70]
+parts/s/6608s01.dat — Philippe Hurbain [Philo]
+parts/s/6608s02.dat — Philippe Hurbain [Philo]
+parts/s/6614s01.dat — Gerald Lasser [GeraldLasser]
+parts/s/6614s02.dat — Gerald Lasser [GeraldLasser]
+parts/s/6641s01.dat — Philippe Hurbain [Philo]
+parts/s/67142s01.dat — Gerald Lasser [GeraldLasser]
+parts/s/67491s01.dat — Gerald Lasser [GeraldLasser]
+parts/s/69778s01.dat — Philippe Hurbain [Philo]
+parts/s/69779s01.dat — Philippe Hurbain [Philo]
+parts/s/69779s02.dat — Philippe Hurbain [Philo]
+parts/s/7101s01.dat — Gerald Lasser [GeraldLasser]
+parts/s/7101s02.dat — Jens Brühl [jb70]
+parts/s/71682s01.dat — Jens Brühl [jb70]
+parts/s/71682s02.dat — Jens Brühl [jb70]
+parts/s/71682s03.dat — Gerald Lasser [GeraldLasser]
+parts/s/71708s01.dat — Gerald Lasser [GeraldLasser]
+parts/s/71710s01.dat — Gerald Lasser [GeraldLasser]
+parts/s/71710s02.dat — Gerald Lasser [GeraldLasser]
+parts/s/80267s01.dat — Philippe Hurbain [Philo]
+parts/s/81346s01.dat — Philippe Hurbain [Philo]
+parts/s/87082s01.dat — Philippe Hurbain [Philo]
+parts/s/87408s01.dat — Philippe Hurbain [Philo]
+parts/s/87761s01.dat — Santeri Piippo [arezey]
+parts/s/89679s01.dat — Jens Brühl [jb70]
+parts/s/98138s01.dat — Magnus Forsberg [MagFors]
+parts/s/98138s02.dat — Magnus Forsberg [MagFors]
+parts/s/faxle1.dat — Steve Bliss [sbliss]
+parts/s/faxle2.dat — Steve Bliss [sbliss]
+parts/s/faxle3.dat — Steve Bliss [sbliss]
+parts/s/faxle4.dat — Steve Bliss [sbliss]
+parts/s/faxle5.dat — Steve Bliss [sbliss]
+parts/s/u9365s02.dat — Philippe Hurbain [Philo]
+
+
+three
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+lucide
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+@fontsource-variable/archivo
+Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+@fontsource-variable/inter
+Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+@fontsource-variable/jetbrains-mono
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+
+This license is copied below, and is also available with a FAQ at: https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
