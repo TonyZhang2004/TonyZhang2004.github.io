@@ -9,7 +9,7 @@ The part definitions have been converted to indexed, compressed triangle meshes 
 Suspension, wheels, flex axles, V6, differential and pin placements adjusted for this model.
 The fitted shock unit compresses the spring and moves the piston along its axis.
 Unofficial parts: https://library.ldraw.org/library/unofficial/
-LEGO logo and instruction pages © The LEGO Group. https://assets.lego.com/logos/v8.5.0/brand-lego.svg
+Instruction pages © The LEGO Group.
 Car graphics approximate selected printed and sticker details. LEGO, Technic and Ferrari
 are trademarks of their respective owners. This personal project is unaffiliated.
 File and creator credits (paths relative to https://library.ldraw.org/library/official/):
