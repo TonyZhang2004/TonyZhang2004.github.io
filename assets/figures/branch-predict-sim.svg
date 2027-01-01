@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="532" height="134" viewBox="0 0 532 134" role="img" aria-labelledby="title description" font-family="'Palatino Linotype', Palatino, Georgia, serif" font-size="18">
+  <title id="title">Branch demo · Two cycles lost on a misprediction</title>
+  <desc id="description">The branch at 0x00 is taken. With Always taken, the target instruction at 0x0C enters fetch in cycle 2 and writes back in cycle 6. With Always not taken, two wrong-path instructions are flushed, delaying fetch until cycle 4 and write-back until cycle 8.</desc>
+  <style>
+    @media (max-width: 420px) {
+      svg, #pipeline { font-size: 22px; }
+    }
+  </style>
+  <defs>
+    <g id="pipeline" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="17">
+      <rect width="258" height="38" fill="#e6eff6"/>
+      <rect x="208" width="50" height="38" fill="#174a79"/>
+      <path d="M51 0v38 M103 0v38 M155 0v38 M207 0v38" stroke="white" stroke-width="2"/>
+      <text y="25" fill="#173f63">
+        <tspan x="25">IF</tspan><tspan x="77">ID</tspan><tspan x="129">EX</tspan><tspan x="181">MEM</tspan><tspan x="233" fill="white">WB</tspan>
+      </text>
+    </g>
+  </defs>
+  <g fill="#171717" text-anchor="end">
+    <text x="150" y="22" font-style="italic">Cycle</text>
+    <text x="150" y="67" textLength="105" lengthAdjust="spacingAndGlyphs">Always taken</text>
+    <text x="150" y="113" textLength="140" lengthAdjust="spacingAndGlyphs">Always not taken</text>
+  </g>
+  <text y="22" fill="#174a79" text-anchor="middle">
+    <tspan x="193">2</tspan><tspan x="245">3</tspan><tspan x="297">4</tspan><tspan x="349">5</tspan><tspan x="401">6</tspan><tspan x="453">7</tspan><tspan x="505">8</tspan>
+  </text>
+  <path d="M2 33H530" stroke="#8da5bb"/>
+  <use href="#pipeline" x="168" y="42"/>
+  <use href="#pipeline" x="272" y="88"/>
+  <rect x="168" y="88" width="102" height="38" fill="#faeee8"/>
+  <text x="219" y="113" text-anchor="middle" fill="#9a3e20">+2 cycles</text>
+</svg>

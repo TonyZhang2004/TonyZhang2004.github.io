@@ -198,6 +198,10 @@ main section + section {
   max-width: 400px;
 }
 
+.figure--branch-predict-sim {
+  max-width: 532px;
+}
+
 .figure--avengine {
   max-width: 480px;
 }
